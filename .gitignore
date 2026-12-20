@@ -42,3 +42,13 @@ next-env.d.ts
 
 .vercel
 .env*.local
+
+/.open-next/
+/.wrangler/
+.dev.vars*
+!.env.example
+
+# Local exports, work files and internal audit evidence
+/output/
+/docs/remediation.md
+/docs/*.jpg

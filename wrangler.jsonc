@@ -1,0 +1,32 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "arbusa-productions",
+	"main": "worker.mjs",
+	"compatibility_date": "2026-08-25",
+
+	"routes": [
+		{ "pattern": "arbusaproductions.com", "custom_domain": true },
+		{ "pattern": "www.arbusaproductions.com/*", "zone_name": "arbusaproductions.com" }
+	],
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"workers_dev": false,
+	"preview_urls": false,
+	"triggers": { "crons": ["17 4 * * *"] },
+	"assets": {
+		"directory": ".open-next/assets",
+		"binding": "ASSETS",
+        "run_worker_first": true,
+	},
+	"observability": {
+		"enabled": false,
+	},
+	"kv_namespaces": [
+		{
+			"binding": "TIKTOK_TOKENS",
+			"id": "991570bab91e49969d535ca4e2e883b1",
+			"remote": true
+		}
+	],
+}
