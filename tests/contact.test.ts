@@ -40,6 +40,8 @@ test("contact sends plain text to business, sets one Reply-To and requires Resen
   assert.equal(messages[0].subject, "Neue Kontaktanfrage von Test");
   assert.equal(messages[0].html, undefined);
   accepted = false;
+  const diagnostics = t.mock.method(console, "error", () => {});
   assert.equal((await send("")).status, 503);
   assert.equal(messages[1].subject, "Neue Kontaktanfrage");
+  assert.deepEqual(diagnostics.mock.calls[0].arguments, ["contact: delivery-unconfirmed"]);
 });

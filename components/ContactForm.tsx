@@ -17,7 +17,7 @@ const translations = {
     sending: "Wird gesendet...",
     send: "Nachricht senden",
     success: "Deine Nachricht wurde erfolgreich gesendet.",
-    failure: "Die Nachricht konnte nicht gesendet werden.",
+    failure: "Der Versand konnte nicht bestätigt werden. Dein Text ist noch da. Schreib uns direkt per E-Mail.",
   },
   en: {
     title: "Contact",
@@ -32,7 +32,7 @@ const translations = {
     sending: "Sending...",
     send: "Send message",
     success: "Your message has been sent successfully.",
-    failure: "Your message could not be sent. Please try again later or email us directly.",
+    failure: "We couldn’t confirm delivery. Your message is still here. Please email us directly.",
   },
 };
 
@@ -41,7 +41,6 @@ const englishErrors: Record<number, string> = {
   403: "This request is not allowed. Please reload the page and try again.",
   413: "Your message is too large. Please shorten it and try again.",
   429: "Too many requests. Please try again later or email us directly.",
-  503: "The service is temporarily unavailable. Please try again later or email us directly.",
 };
 
 export default function ContactForm({ locale = "de" }: { locale?: "de" | "en" }) {
@@ -82,6 +81,7 @@ export default function ContactForm({ locale = "de" }: { locale?: "de" | "en" })
       if (!response.ok || result?.success !== true) {
         setStatus("error");
         setErrorMessage(
+          response.status >= 500 ? copy.failure :
           locale === "en" ? englishErrors[response.status] || copy.failure : result.error || copy.failure,
         );
         return;
