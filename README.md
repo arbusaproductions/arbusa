@@ -13,6 +13,19 @@ Cloudflare serves production. A direct Wrangler deployment does not save changes
 - Shared layout, contact form and language switcher: `components/`. Route pairs: `lib/site.ts`.
 - Server endpoints: `app/api/`. Worker entry point and schedule: `worker.mjs` and `wrangler.jsonc`.
 
+## Partners and contact
+
+Maintain approved, localized deals separately in `lib/garage-partners.ts` (English)
+and `lib/production-partners.ts` (German). See `lib/partner.ts` for the required fields.
+Use a unique, stable lowercase ID, HTTPS destination, campaign kind and disclosure in
+the page language. Codes, local logos and offer lists are optional. The English bio
+link is https://arbusaproductions.com/en#partners and each campaign has its own
+`/en#<id>` link. An empty list shows the collaboration invitation only.
+
+Both forms use `/api/contact`. Resend must verify the sender domain, including DKIM
+and its return-path MX and SPF records. Keep the Workspace MX on the root domain.
+The Resend API accepting a message does not confirm delivery to the mailbox.
+
 For a fresh workspace, run `git clone https://github.com/arbusaproductions/arbusa.git`
 and enter the `arbusa` directory. Use Node.js 22.19 or compatible and npm.
 Existing checkout: check `git status`, fetch origin and fast-forward a clean main with

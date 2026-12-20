@@ -4,7 +4,7 @@ export const metadata = pageMetadata("Datenschutz", '/datenschutz', "Information
 export default function Datenschutz() {
   return (
     <main id="content" className="min-h-screen bg-neutral-950 text-white p-6">
-      <div className="mx-auto max-w-3xl space-y-8">
+      <div className="mx-auto max-w-3xl space-y-8 [&_a]:underline [&_a:hover]:text-emerald-400">
         <h1 className="text-2xl font-bold">Datenschutzerklärung</h1>
 
         <section>
@@ -34,10 +34,10 @@ export default function Datenschutz() {
           <p className="mt-3">
             E-Mail:{" "}
             <a
-              href="mailto:arbusa.productions@gmail.com"
+              href="mailto:richard@arbusaproductions.com"
               className="underline hover:text-emerald-400"
             >
-              arbusa.productions@gmail.com
+              richard@arbusaproductions.com
             </a>
           </p>
 
@@ -113,23 +113,7 @@ export default function Datenschutz() {
             IT-Systeme vor Missbrauch und Angriffen.
           </p>
 
-          <p className="mt-3">
-            Soweit Cloudflare personenbezogene Daten in unserem Auftrag
-            verarbeitet, erfolgt dies auf Grundlage eines
-            Auftragsverarbeitungsvertrags gemäß Art. 28 DSGVO. Das Data
-            Processing Addendum von Cloudflare ist Bestandteil der für die von
-            uns genutzten Dienste geltenden Vertragsbedingungen.
-          </p>
-
-          <p className="mt-3">
-            Eine Verarbeitung von Daten außerhalb der Europäischen Union bzw.
-            des Europäischen Wirtschaftsraums, insbesondere in den USA, kann
-            nicht ausgeschlossen werden. Cloudflare stützt entsprechende
-            Datenübermittlungen unter anderem auf das EU-US Data Privacy
-            Framework sowie, soweit erforderlich, auf Standardvertragsklauseln
-            der Europäischen Kommission.
-          </p>
-
+          <p className="mt-3">Cloudflare kann Daten außerhalb des EWR, insbesondere in den USA, verarbeiten. Die <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Auftragsverarbeitungsbedingungen</a> beschreiben die Verarbeitung im Auftrag sowie das EU-US Data Privacy Framework und Standardvertragsklauseln für Datenübermittlungen (siehe Abschnitt 9).</p>
           <p className="mt-3">
             Weitere Informationen finden Sie unter{" "}
             <a
@@ -209,216 +193,29 @@ export default function Datenschutz() {
         </section>
 
         <section>
-          <h2 className="text-lg font-semibold mb-3">
-            6. Kontaktaufnahme per E-Mail
-          </h2>
-
-          <p>
-            Wenn Sie uns per E-Mail kontaktieren, verarbeiten wir die von Ihnen
-            übermittelten personenbezogenen Daten zur Bearbeitung und
-            Beantwortung Ihrer Anfrage.
-          </p>
-
-          <p className="mt-3">
-            Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes
-            Interesse liegt in der Bearbeitung und Beantwortung eingehender
-            Anfragen.
-          </p>
-
-          <p className="mt-3">
-            Zielt Ihre Kontaktaufnahme auf den Abschluss oder die Durchführung
-            eines Vertrags ab, erfolgt die Verarbeitung zusätzlich bzw.
-            vorrangig auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO.
-          </p>
+          <h2 className="text-lg font-semibold mb-3">6. Kontakt per E-Mail</h2>
+          <p className="mt-3">Direkte E-Mails an <a href="mailto:business@arbusaproductions.com">business@arbusaproductions.com</a> und <a href="mailto:richard@arbusaproductions.com">richard@arbusaproductions.com</a> gehen in unseren geschäftlichen Postfächern bei Google Workspace ein. Wir verarbeiten Ihre Kontaktdaten, Ihre Nachricht und gegebenenfalls Anhänge, um Ihre Anfrage zu bearbeiten und zu beantworten.</p>
+          <p className="mt-3">Für die Kommunikation per E-Mail und Kontaktformular einschließlich der technischen Übermittlung nach Abschnitt 8 und der Bearbeitung nach Abschnitt 9 gilt Art. 6 Abs. 1 lit. b DSGVO, soweit sie für einen Vertrag mit Ihnen oder für vorvertragliche Maßnahmen auf Ihre Anfrage erforderlich ist. Bei sonstigen Anfragen ist unser berechtigtes Interesse an einer sicheren, zuverlässigen Kommunikation die Grundlage nach Art. 6 Abs. 1 lit. f DSGVO. Soweit wir gesetzliche Pflichten erfüllen, etwa bei der Bearbeitung von Betroffenenanfragen, gilt Art. 6 Abs. 1 lit. c DSGVO.</p>
         </section>
 
         <section>
           <h2 className="text-lg font-semibold mb-3">7. Kontaktformular</h2>
-
-          <p>
-            Auf unserer Website stellen wir unter{" "}
-            <Link prefetch={false} href="/kontakt" className="underline hover:text-emerald-400">
-              arbusaproductions.com/kontakt
-            </Link>{" "}
-            ein Kontaktformular zur Verfügung.
-          </p>
-
-          <p className="mt-3">
-            Wenn Sie das Kontaktformular verwenden, verarbeiten wir insbesondere
-            folgende von Ihnen eingegebene Daten:
-          </p>
-
-          <ul className="mt-3 list-disc pl-6 space-y-1">
-            <li>Name (freiwillig)</li>
-            <li>E-Mail-Adresse</li>
-            <li>Inhalt Ihrer Nachricht</li>
-          </ul>
-
-          <p className="mt-3">
-            Die Verarbeitung erfolgt ausschließlich zum Zweck der Übermittlung,
-            Bearbeitung und Beantwortung Ihrer Anfrage.
-          </p>
-
-          <p className="mt-3">
-            Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes
-            Interesse besteht darin, Besuchern eine einfache und zuverlässige
-            Kontaktmöglichkeit anzubieten. Zielt Ihre Anfrage auf den Abschluss
-            oder die Durchführung eines Vertrags ab, erfolgt die Verarbeitung
-            zusätzlich bzw. vorrangig auf Grundlage von Art. 6 Abs. 1 lit. b
-            DSGVO.
-          </p>
-
-          <p className="mt-3">
-            Die Bereitstellung der Daten ist weder gesetzlich noch vertraglich
-            vorgeschrieben. Ohne die für die Kontaktaufnahme erforderlichen
-            Angaben können wir eine über das Formular übermittelte Anfrage
-            jedoch nicht bearbeiten.
-          </p>
+          <p className="mt-3">Unser <Link prefetch={false} href="/kontakt">Kontaktformular</Link> benötigt Ihre E-Mail-Adresse und Ihre Nachricht. Ihren Namen können Sie freiwillig angeben. Sie sind weder gesetzlich noch vertraglich zur Angabe verpflichtet. Ohne die Pflichtfelder ist der Versand über das Formular nicht möglich.</p>
+          <p className="mt-3">Der Cloudflare Worker prüft die Eingaben, begrenzt missbräuchliche Anfragen und übergibt die Nachricht an Resend. Unsere Anwendung speichert die Nachricht nicht in einer eigenen Datenbank. Einzelheiten zur Missbrauchsabwehr finden Sie unter Abschnitt 10.</p>
         </section>
 
         <section>
-          <h2 className="text-lg font-semibold mb-3">
-            8. Versand von Kontaktanfragen über Resend
-          </h2>
-
-          <p>
-            Für die technische Übermittlung von Nachrichten aus unserem
-            Kontaktformular verwenden wir den E-Mail-Versanddienst Resend.
-            Anbieter ist:
-          </p>
-
-          <p className="mt-3">
-            Plus Five Five, Inc.
-            <br />
-            2261 Market Street #5039
-            <br />
-            San Francisco, CA 94114
-            <br />
-            USA
-          </p>
-
-          <p className="mt-3">
-            Beim Absenden des Kontaktformulars werden die zur Übermittlung
-            erforderlichen Daten an Resend übermittelt. Hierzu gehören
-            insbesondere Name, E-Mail-Adresse und Inhalt Ihrer Nachricht.
-          </p>
-
-          <p className="mt-3">
-            Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f
-            DSGVO. Unser berechtigtes Interesse liegt in der zuverlässigen und
-            sicheren technischen Übermittlung von Kontaktanfragen. Bei
-            vorvertraglichen oder vertraglichen Anfragen ist zusätzlich bzw.
-            vorrangig Art. 6 Abs. 1 lit. b DSGVO Rechtsgrundlage.
-          </p>
-
-          <p className="mt-3">
-            Resends Data Processing Addendum gemäß Art. 28 DSGVO ist nach den Vertragsbedingungen in den Nutzungsvertrag einbezogen. Resend verarbeitet Kundendaten nach eigenen Angaben
-            grundsätzlich in den USA. Datenübermittlungen werden insbesondere
-            durch Standardvertragsklauseln der Europäischen Kommission sowie die
-            Teilnahme von Resend am EU-US Data Privacy Framework abgesichert.
-          </p>
-
-          <p className="mt-3">
-            Nach Angaben von Resend werden E-Mail- und Logdaten bei den Tarifen
-            Free, Pro und Scale grundsätzlich für 30 Tage gespeichert. Backups
-            werden nach Angaben des Anbieters für einen begrenzten zusätzlichen
-            Zeitraum vorgehalten.
-          </p>
-
-          <p className="mt-3">
-            Weitere Informationen finden Sie unter{" "}
-            <a
-              href="https://resend.com/legal/privacy-policy"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline hover:text-emerald-400"
-            >
-              resend.com/legal/privacy-policy
-            </a>{" "}
-            sowie unter{" "}
-            <a
-              href="https://resend.com/security/gdpr"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline hover:text-emerald-400"
-            >
-              resend.com/security/gdpr
-            </a>
-            .
-          </p>
+          <h2 className="text-lg font-semibold mb-3">8. Versand über Resend</h2>
+          <p className="mt-3">Für Nachrichten aus beiden Kontaktformularen nutzen wir Resend (Plus Five Five, Inc., USA). Resend übermittelt die Nachricht mit Ihrem optionalen Namen und Ihrer E-Mail-Adresse an <a href="mailto:business@arbusaproductions.com">business@arbusaproductions.com</a>. Ihre Adresse dient als Antwortadresse. Resend verarbeitet dazu auch Versandzeitpunkt, Empfänger und Zustellstatus. Direkt an uns gesendete E-Mails durchlaufen diesen Formularversand nicht.</p>
+          <p className="mt-3">Nach <a href="https://resend.com/security/gdpr">Angaben von Resend</a> werden Kundendaten in den USA gespeichert. Resend nennt für die Tarife Free, Pro und Scale 30 Tage für versendete E-Mails und Protokolle sowie sieben Tage für Sicherungskopien. Bei Enterprise können abweichende Fristen gelten. Die Fristen im Postfach sind davon unabhängig.</p>
+          <p className="mt-3">Resend beschreibt in seinen <a href="https://resend.com/legal/dpa">Auftragsverarbeitungsbedingungen</a> die EU-Standardvertragsklauseln und verweist zusätzlich auf das EU-US Data Privacy Framework.</p>
         </section>
 
         <section>
-          <h2 className="text-lg font-semibold mb-3">
-            9. Bearbeitung von Kontaktanfragen über Gmail
-          </h2>
-
-          <p>
-            Eingehende Kontaktanfragen werden an unser derzeit genutztes normales Gmail-Postfach bei Google übermittelt und dort zur Bearbeitung
-            gespeichert.
-          </p>
-
-          <p className="mt-3">
-            Anbieter der Google-Dienste im Europäischen Wirtschaftsraum ist:
-          </p>
-
-          <p className="mt-3">
-            Google Ireland Limited
-            <br />
-            Gordon House
-            <br />
-            Barrow Street
-            <br />
-            Dublin 4
-            <br />
-            Irland
-          </p>
-
-          <p className="mt-3">
-            Dabei können insbesondere Name, E-Mail-Adresse, Nachrichteninhalt
-            sowie weitere von Ihnen freiwillig übermittelte Informationen
-            verarbeitet werden.
-          </p>
-
-          <p className="mt-3">
-            Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f
-            DSGVO. Unser berechtigtes Interesse besteht in der zuverlässigen
-            Bearbeitung und Verwaltung eingehender Kommunikation. Bei
-            vorvertraglichen oder vertraglichen Anfragen erfolgt die
-            Verarbeitung zusätzlich bzw. vorrangig auf Grundlage von Art. 6 Abs.
-            1 lit. b DSGVO.
-          </p>
-
-          <p className="mt-3">
-            Google betreibt Server weltweit, sodass eine Verarbeitung
-            personenbezogener Daten außerhalb des Europäischen Wirtschaftsraums,
-            insbesondere in den USA, nicht ausgeschlossen werden kann. Google
-            LLC nimmt am EU-US Data Privacy Framework teil und verwendet nach
-            eigenen Angaben, soweit erforderlich, weitere geeignete Garantien
-            wie Standardvertragsklauseln.
-          </p>
-
-          <p className="mt-3">
-            Weitere Informationen finden Sie unter{" "}
-            <a
-              href="https://policies.google.com/privacy?hl=de"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline hover:text-emerald-400"
-            >
-              policies.google.com/privacy
-            </a>{" "}
-            und{" "}
-            <a
-              href="https://policies.google.com/privacy/frameworks?hl=de"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline hover:text-emerald-400"
-            >
-              policies.google.com/privacy/frameworks
-            </a>
-            .
-          </p>
+          <h2 className="text-lg font-semibold mb-3">9. Bearbeitung mit Google Workspace (Gmail)</h2>
+          <p className="mt-3">Wir verwenden Gmail als Bestandteil von Google Workspace, um E-Mails und Formularnachrichten zu empfangen, zu verwalten, zu speichern und zu beantworten. Dazu gehören Absender- und Empfängeradressen, Namen, Betreff, Inhalt, Anhänge und technische Zustelldaten. Für die Aufbewahrung gilt Abschnitt 11.</p>
+          <p className="mt-3">Für direkte Workspace-Verträge mit Rechnungsadresse in Deutschland nennt Google grundsätzlich Google Cloud EMEA Limited, Dublin, Irland. Maßgeblich sind die <a href="https://cloud.google.com/terms/google-entity">Anbieterzuordnung</a> und der jeweilige Vertrag. Google beschreibt seine Rolle als Auftragsverarbeiter im <a href="https://cloud.google.com/terms/data-processing-addendum">Cloud Data Processing Addendum</a>. Google und Unterauftragsverarbeiter können Daten auch außerhalb des EWR, insbesondere in den USA, verarbeiten.</p>
+          <p className="mt-3">Für die hier genannten Dienstleister gilt bei einer Verarbeitung in unserem Auftrag Art. 28 DSGVO. Für Übermittlungen außerhalb des EWR kommen Angemessenheitsbeschlüsse nach Art. 45 DSGVO (bei US-Empfängern insbesondere eine gültige, einschlägige Zertifizierung nach dem EU-US Data Privacy Framework) oder geeignete Garantien nach Art. 46 DSGVO wie EU-Standardvertragsklauseln mit gegebenenfalls ergänzenden Maßnahmen in Betracht. Auskunft und Kopien der einschlägigen Garantien können Sie über den Kontakt in Abschnitt 1 anfordern.</p>
         </section>
 
         <section>
@@ -439,6 +236,7 @@ export default function Datenschutz() {
             Sie unsere Website und es gelten die Datenschutzbestimmungen des
             jeweiligen Anbieters.
           </p>
+          <p className="mt-3">Wenn Sie einem Werbe- oder Affiliate-Link folgen, erhält der verlinkte Dienst Ihre Anfrage einschließlich IP-Adresse und gegebenenfalls einer Partnerkennung in der URL. Der Anbieter kann damit Käufe zuordnen und Provisionen abrechnen. Wir zeigen diese Links zur Finanzierung unserer Inhalte an (Art. 6 Abs. 1 lit. f DSGVO).</p>
         </section>
 
         <section>
@@ -446,7 +244,7 @@ export default function Datenschutz() {
           <p className="mb-3">Die Follower- und Abonnentenzahlen betreffen unsere eigenen Profile. Unser Server ruft sie bei YouTube, Instagram, Facebook und TikTok über deren Schnittstellen ab. Bei Snapchat wird die öffentlich zugängliche Profilseite serverseitig ausgelesen. Ihr Browser ruft dafür nur unsere eigenen API-Routen auf. Ihre IP-Adresse und Browserdaten werden dabei nicht an die Plattformen weitergeleitet. Zugangstokens verbleiben auf dem Server. Rechtsgrundlage für die Präsentation unserer Profilstatistiken ist Art. 6 Abs. 1 lit. f DSGVO.</p>
           <p className="mb-3">Zur Zwischenspeicherung und Missbrauchsabwehr verwenden wir Upstash Redis (Upstash, Inc., USA). Social-Media-Zahlen werden üblicherweise zehn Minuten zwischengespeichert. Bei einem Ausfall können bis zu 24 Stunden alte Werte angezeigt werden. Ist kein Wert verfügbar, bleibt der Zähler ausgeblendet.</p>
           <p className="mb-3">Für die Begrenzung missbräuchlicher Kontakt- und Administrationsanfragen erzeugt unser Server aus Ihrer IP-Adresse eine mit einem geheimen Schlüssel geschützte Kennung, die je Zeitfenster wechselt. Upstash erhält diese pseudonymisierte Kennung und einen Anfragenzähler. Die ursprüngliche Besucher-IP, E-Mail-Adresse und Nachrichteninhalte werden nicht als Datenbankeinträge übermittelt. Die Kennungen werden nach zehn Minuten gelöscht. Ein globaler Anfragenzähler ohne Besucherkennung wird nach einer Stunde gelöscht. OAuth-Sicherheitszustände für Administratoren werden nach spätestens zehn Minuten gelöscht.</p>
-          <p className="mb-3">Rechtsgrundlage für die Missbrauchsabwehr ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse ist der Schutz der Website und des E-Mail-Versands vor Missbrauch. Upstashs Auftragsverarbeitungsbedingungen sind nach seinen Nutzungsbedingungen Bestandteil des Vertrags und enthalten Standardvertragsklauseln für Drittlandübermittlungen. Eine Verarbeitung außerhalb des EWR kann nicht ausgeschlossen werden. Weitere Informationen: <a href="https://upstash.com/trust/privacy.pdf" target="_blank" rel="noopener noreferrer" className="underline">Datenschutzhinweise von Upstash</a> und <a href="https://upstash.com/trust/dpa.pdf" target="_blank" rel="noopener noreferrer" className="underline">Auftragsverarbeitungsbedingungen</a>.</p>
+          <p className="mb-3">Rechtsgrundlage für die Missbrauchsabwehr ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse ist der Schutz der Website und des E-Mail-Versands vor Missbrauch. Upstashs Auftragsverarbeitungsbedingungen enthalten Standardvertragsklauseln für Drittlandübermittlungen. Eine Verarbeitung außerhalb des EWR kann nicht ausgeschlossen werden. Weitere Informationen: <a href="https://upstash.com/trust/privacy.pdf" target="_blank" rel="noopener noreferrer" className="underline">Datenschutzhinweise von Upstash</a> und <a href="https://upstash.com/trust/dpa.pdf" target="_blank" rel="noopener noreferrer" className="underline">Auftragsverarbeitungsbedingungen</a>.</p>
         </section>
 
         <section>
@@ -471,12 +269,7 @@ export default function Datenschutz() {
             Speicherung oder sonstigen rechtlichen Gründe entgegenstehen.
           </p>
 
-          <p className="mt-3">
-            Soweit eine Anfrage zu einem Vertragsverhältnis führt oder
-            geschäfts- bzw. steuerrechtlich aufbewahrungspflichtige
-            Korrespondenz enthält, kann eine längere gesetzliche
-            Aufbewahrungsfrist gelten.
-          </p>
+          <p className="mt-3">Bei gesetzlichen Aufbewahrungspflichten gilt Art. 6 Abs. 1 lit. c DSGVO. Nach <a href="https://www.gesetze-im-internet.de/ao_1977/__147.html">§ 147 AO</a> bzw. <a href="https://www.gesetze-im-internet.de/hgb/__257.html">§ 257 HGB</a> sind aufbewahrungspflichtige Geschäftsbriefe regelmäßig sechs Jahre, Buchungsbelege acht Jahre aufzubewahren, gerechnet ab Ende des Kalenderjahrs des Empfangs, Versands bzw. der Entstehung. Das betrifft nicht jede Anfrage.</p>
         </section>
 
         <section>
@@ -591,7 +384,7 @@ export default function Datenschutz() {
             Anforderungen ändern.
           </p>
 
-          <p className="mt-3">Stand: 9. Oktober 2026</p>
+          <p className="mt-3">Stand 20. Dezember 2026</p>
         </section>
       </div>
     </main>

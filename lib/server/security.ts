@@ -39,7 +39,7 @@ export function validateContact(body: Record<string, unknown>) {
     return value.trim();
   };
   const name = field("name", 100, true), email = field("email", 200), message = field("message", 5000), website = field("website", 200, true);
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || /[\x00-\x1f\x7f]/.test(email + name) || !message || /[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]/.test(message)) throw new HttpError(400, "Bitte E-Mail-Adresse und Nachricht prüfen.");
+  if (!/^[^\s@,;:<>"]+@[^\s@,;:<>"]+\.[^\s@,;:<>"]+$/.test(email) || /[\x00-\x1f\x7f]/.test(email + name) || !message || /[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]/.test(message)) throw new HttpError(400, "Bitte E-Mail-Adresse und Nachricht prüfen.");
   return { name, email, message, website };
 }
 export function checkOrigin(request: Request) {

@@ -25,7 +25,7 @@ export default function Imprint() {
       <section>
         <h2>Contact</h2>
         <p>
-          Email: <a href="mailto:arbusa.productions@gmail.com">arbusa.productions@gmail.com</a><br />
+          Email: <a href="mailto:richard@arbusaproductions.com">richard@arbusaproductions.com</a><br />
           Contact form: <Link prefetch={false} href="/en/contact">www.arbusaproductions.com/en/contact</Link>
         </p>
       </section>

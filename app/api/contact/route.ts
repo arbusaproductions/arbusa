@@ -13,13 +13,13 @@ export async function POST(request: Request) {
     if (globalCount > 100) throw new HttpError(429, "Bitte später erneut versuchen oder direkt per E-Mail schreiben.");
     const env = runtimeEnv();
     if (!env.RESEND_API_KEY) throw new Error("Mail unavailable");
-    const { error } = await new Resend(env.RESEND_API_KEY).emails.send({
-      from: env.CONTACT_FROM_EMAIL || "Arbusa Kontaktformular <onboarding@resend.dev>",
-      to: "arbusa.productions@gmail.com", replyTo: email,
+    const { data, error } = await new Resend(env.RESEND_API_KEY).emails.send({
+      from: env.CONTACT_FROM_EMAIL || "Arbusa Kontaktformular <kontaktformular@arbusaproductions.com>",
+      to: "business@arbusaproductions.com", replyTo: email,
       subject: `Neue Kontaktanfrage${name ? ` von ${name}` : ""}`,
       text: `Neue Nachricht über arbusaproductions.com\n\nName: ${name || "Nicht angegeben"}\nE-Mail: ${email}\n\nNachricht:\n${message}`,
     });
-    if (error) throw new Error("Mail unavailable");
+    if (error || !data?.id) throw new Error("Mail unavailable");
     return NextResponse.json({ success: true }, { headers: { "Cache-Control": "no-store" } });
   } catch (error) { return apiError(error); }
 }

@@ -32,10 +32,10 @@ export default function Impressum() {
         <p>
           E-Mail:{" "}
           <a
-            href="mailto:arbusa.productions@gmail.com"
+            href="mailto:richard@arbusaproductions.com"
             className="underline hover:text-emerald-400"
           >
-            arbusa.productions@gmail.com
+            richard@arbusaproductions.com
           </a>
           <br />
           Kontaktformular:{" "}

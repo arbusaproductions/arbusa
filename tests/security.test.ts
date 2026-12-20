@@ -31,6 +31,7 @@ test("contact rejects coercion, mail header injection and missing messages", () 
   assert.throws(() => validateContact({ name: {}, email: "a@example.com", message: "Hi" }), HttpError);
   assert.throws(() => validateContact({ name: "a\r\nBcc: x@example.com", email: "a@example.com", message: "Hi" }), HttpError);
   assert.throws(() => validateContact({ email: "a@example.com", message: " " }), HttpError);
+  assert.throws(() => validateContact({ email: "a,b@example.com", message: "Hello" }), HttpError);
   assert.equal(validateContact({ email: "a@example.com", message: "Hello\nWorld" }).name, "");
 });
 test("JSON reader enforces content type, shape and streamed byte limit", async () => {

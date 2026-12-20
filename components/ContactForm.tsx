@@ -7,8 +7,7 @@ const translations = {
   de: {
     title: "Kontakt",
     intro: "Du möchtest uns etwas mitteilen oder hast eine Anfrage? Schreib uns einfach über das Kontaktformular.",
-    noScript: "Für das Kontaktformular ist JavaScript erforderlich. Du kannst uns auch direkt per ",
-    emailLink: "E-Mail schreiben",
+    emailLink: "Direkt per E-Mail",
     name: "Name (freiwillig)",
     email: "E-Mail-Adresse (Pflichtfeld)",
     message: "Nachricht (Pflichtfeld)",
@@ -23,8 +22,7 @@ const translations = {
   en: {
     title: "Contact",
     intro: "Have a question or something you would like to share? Send us a message using the contact form.",
-    noScript: "This contact form requires JavaScript. You can also ",
-    emailLink: "email us directly",
+    emailLink: "Email us directly",
     name: "Name (optional)",
     email: "Email address (required)",
     message: "Message (required)",
@@ -81,7 +79,7 @@ export default function ContactForm({ locale = "de" }: { locale?: "de" | "en" })
 
       const result = await response.json();
 
-      if (!response.ok) {
+      if (!response.ok || result?.success !== true) {
         setStatus("error");
         setErrorMessage(
           locale === "en" ? englishErrors[response.status] || copy.failure : result.error || copy.failure,
@@ -106,7 +104,9 @@ export default function ContactForm({ locale = "de" }: { locale?: "de" | "en" })
           {copy.intro}
         </p>
 
-        <noscript><p className="mb-5">{copy.noScript}<a className="underline" href="mailto:arbusa.productions@gmail.com">{copy.emailLink}</a>.</p></noscript>
+        <p className="mb-5 text-sm text-neutral-300">
+          {copy.emailLink} · <a className="underline hover:text-emerald-400" href="mailto:business@arbusaproductions.com">business@arbusaproductions.com</a>
+        </p>
         <form method="post" action="/api/contact" aria-busy={status === "sending"} onSubmit={handleSubmit} className="space-y-5">
           <div>
             <label htmlFor="name" className="mb-2 block font-medium">
@@ -194,7 +194,8 @@ export default function ContactForm({ locale = "de" }: { locale?: "de" | "en" })
 
           {status === "error" && (
             <p className="rounded-lg border border-red-700 bg-red-950/40 p-4">
-              {errorMessage}
+              {errorMessage}{" "}
+              <a className="underline" href="mailto:business@arbusaproductions.com">business@arbusaproductions.com</a>
             </p>
           )}
           </div>

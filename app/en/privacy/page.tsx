@@ -22,7 +22,7 @@ export default function PrivacyPolicy() {
           Germany
         </p>
         <p>Represented by Richard Petrauskas and Thomas Petrauskas.</p>
-        <p>Email: <a href="mailto:arbusa.productions@gmail.com">arbusa.productions@gmail.com</a></p>
+        <p>Email: <a href="mailto:richard@arbusaproductions.com">richard@arbusaproductions.com</a></p>
         <p>Further details are available in our <Link prefetch={false} href="/en/imprint">Imprint</Link>.</p>
       </section>
       <section>
@@ -37,8 +37,7 @@ export default function PrivacyPolicy() {
         <p>When you visit our website, Cloudflare processes technically necessary data. This may include your IP address, the date and time of access, the requested URL, HTTP method, browser and device information, operating system information, HTTP headers, status codes and technical information about the connection and traffic.</p>
         <p>The processing serves in particular to deliver the website, ensure stability and security, prevent abusive access and attacks, and analyse errors.</p>
         <p>The legal basis is Article 6(1)(f) GDPR. Our legitimate interest is the secure, stable, efficient and reliable delivery of our website and the protection of our IT systems against abuse and attacks.</p>
-        <p>Where Cloudflare processes personal data on our behalf, this takes place on the basis of a data processing agreement pursuant to Article 28 GDPR. Cloudflare&apos;s Data Processing Addendum forms part of the contractual terms applicable to the services we use.</p>
-        <p>Processing outside the European Union or the European Economic Area, particularly in the USA, cannot be ruled out. Cloudflare bases the relevant data transfers, among other things, on the EU-US Data Privacy Framework and, where necessary, the European Commission&apos;s standard contractual clauses.</p>
+        <p>Cloudflare may process data outside the EEA, including in the United States. Its <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">data processing terms</a> cover processing on behalf of customers and describe transfer mechanisms including the EU-US Data Privacy Framework and standard contractual clauses (see section 9).</p>
         <p>Further information is available in <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare&apos;s privacy policy</a>.</p>
       </section>
       <section>
@@ -58,52 +57,42 @@ export default function PrivacyPolicy() {
       </section>
       <section>
         <h2>6. Contact by email</h2>
-        <p>If you contact us by email, we process the personal data you provide to handle and respond to your enquiry.</p>
-        <p>The legal basis is Article 6(1)(f) GDPR. Our legitimate interest is handling and responding to incoming enquiries.</p>
-        <p>If you contact us with a view to entering into or performing a contract, processing is additionally or primarily based on Article 6(1)(b) GDPR.</p>
+        <p>Direct emails to <a href="mailto:business@arbusaproductions.com">business@arbusaproductions.com</a> and <a href="mailto:richard@arbusaproductions.com">richard@arbusaproductions.com</a> arrive in our business mailboxes in Google Workspace. We process your contact details, message and any attachments to handle and answer your enquiry.</p>
+        <p>Article 6(1)(b) GDPR applies to email and form enquiries, including transmission under section 8 and handling under section 9, where necessary to perform a contract with you or take steps at your request before entering into one. For other enquiries we rely on our legitimate interest in secure, reliable communication under Article 6(1)(f) GDPR. Article 6(1)(c) GDPR applies where we meet legal obligations, such as responding to data subject requests.</p>
       </section>
+
       <section>
         <h2>7. Contact form</h2>
-        <p>Our website provides a <Link prefetch={false} href="/en/contact">contact form</Link>.</p>
-        <p>If you use it, we process in particular the following information you enter</p>
-        <ul className="list-disc pl-6">
-          <li>Name (optional)</li><li>Email address</li><li>Content of your message</li>
-        </ul>
-        <p>The processing takes place exclusively to transmit, handle and respond to your enquiry.</p>
-        <p>The legal basis is Article 6(1)(f) GDPR. Our legitimate interest is providing visitors with a simple, reliable means of contacting us. If your enquiry concerns entering into or performing a contract, processing is additionally or primarily based on Article 6(1)(b) GDPR.</p>
-        <p>Providing the data is neither a statutory nor a contractual requirement. However, without the information necessary to contact you, we cannot process an enquiry submitted through the form.</p>
+        <p>Our <Link prefetch={false} href="/en/contact">contact form</Link> requires your email address and message. Your name is optional. Providing this information is neither a legal nor a contractual obligation. We cannot send the form without the required fields.</p>
+        <p>Our Cloudflare Worker checks the input, limits abusive requests and passes the message to Resend. Our application does not store messages in a separate database. See section 10 for abuse prevention.</p>
       </section>
+
       <section>
-        <h2>8. Transmission of contact enquiries through Resend</h2>
-        <p>We use the email delivery service Resend for the technical transmission of messages from our contact form. The provider is</p>
-        <p>Plus Five Five, Inc.<br />2261 Market Street #5039<br />San Francisco, CA 94114<br />USA</p>
-        <p>When you submit the contact form, the data necessary for delivery is transmitted to Resend. This includes in particular your name, email address and message content.</p>
-        <p>The processing is based on Article 6(1)(f) GDPR. Our legitimate interest is the reliable and secure technical transmission of contact enquiries. For pre-contractual or contractual enquiries, Article 6(1)(b) GDPR is an additional or primary legal basis.</p>
-        <p>Under Resend&apos;s contractual terms, its Data Processing Addendum pursuant to Article 28 GDPR is incorporated into the service agreement. According to Resend, customer data is generally processed in the USA. Data transfers are safeguarded in particular by the European Commission&apos;s standard contractual clauses and Resend&apos;s participation in the EU-US Data Privacy Framework.</p>
-        <p>According to Resend, email and log data on its Free, Pro and Scale plans is generally stored for 30 days. The provider states that backups are retained for a limited additional period.</p>
-        <p>Further information is available in <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Resend&apos;s privacy policy</a> and <a href="https://resend.com/security/gdpr" target="_blank" rel="noopener noreferrer">GDPR information</a>.</p>
+        <h2>8. Delivery through Resend</h2>
+        <p>We use Resend (Plus Five Five, Inc., USA) to deliver messages from both forms to <a href="mailto:business@arbusaproductions.com">business@arbusaproductions.com</a>. Resend processes your message, optional name, email address, sending time, recipient and delivery status. Your email address is used as the reply address. Direct emails to us bypass this form delivery service.</p>
+        <p>According to <a href="https://resend.com/security/gdpr">Resend</a>, customer data is stored in the United States. Resend specifies 30 days for sent emails and logs on its Free, Pro and Scale plans and seven days for backups. Enterprise periods may vary. Separate retention periods apply in our mailbox.</p>
+        <p>Resend describes EU standard contractual clauses in its <a href="https://resend.com/legal/dpa">data processing terms</a> and also refers to the EU-US Data Privacy Framework.</p>
       </section>
+
       <section>
-        <h2>9. Handling contact enquiries through Gmail</h2>
-        <p>Incoming contact enquiries are forwarded to the standard Gmail mailbox we currently use at Google and stored there for handling.</p>
-        <p>The provider of Google services in the European Economic Area is</p>
-        <p>Google Ireland Limited<br />Gordon House<br />Barrow Street<br />Dublin 4<br />Ireland</p>
-        <p>This processing may include in particular your name, email address, message content and any further information you voluntarily provide.</p>
-        <p>The legal basis is Article 6(1)(f) GDPR. Our legitimate interest is the reliable handling and management of incoming communications. For pre-contractual or contractual enquiries, processing is additionally or primarily based on Article 6(1)(b) GDPR.</p>
-        <p>Google operates servers worldwide, so processing of personal data outside the European Economic Area, particularly in the USA, cannot be ruled out. Google LLC participates in the EU-US Data Privacy Framework and states that it uses other appropriate safeguards, such as standard contractual clauses, where necessary.</p>
-        <p>Further information is available in <a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener noreferrer">Google&apos;s privacy policy</a> and <a href="https://policies.google.com/privacy/frameworks?hl=en" target="_blank" rel="noopener noreferrer">information on data transfer frameworks</a>.</p>
+        <h2>9. Handling enquiries with Google Workspace (Gmail)</h2>
+        <p>We use Gmail as part of Google Workspace to receive, manage, store and answer emails and messages from our forms. Data includes sender and recipient addresses, names, subjects, content, attachments and technical delivery information. See section 11 for retention.</p>
+        <p>Google generally lists Google Cloud EMEA Limited, Dublin, Ireland, for direct Workspace contracts with a German billing address. The <a href="https://cloud.google.com/terms/google-entity">provider list</a> and the specific contract determine the applicable entity. Google describes its role as a processor in its <a href="https://cloud.google.com/terms/data-processing-addendum">Cloud Data Processing Addendum</a>. Google and its subprocessors may process data outside the EEA, including in the United States.</p>
+        <p>Article 28 GDPR applies where the providers listed here process personal data on our behalf. Transfers outside the EEA may rely on adequacy decisions under Article 45 GDPR (in particular, a valid, applicable EU-US Data Privacy Framework certification for US recipients) or appropriate safeguards under Article 46 GDPR such as EU standard contractual clauses with supplementary measures where needed. You can request details and copies of applicable safeguards using the contact in section 1.</p>
       </section>
+
       <section>
         <h2>10. Links to social networks and external websites</h2>
         <p>Our website contains ordinary links to external websites and social networks, in particular TikTok, Instagram, YouTube, Facebook and Snapchat.</p>
         <p>These are not embedded social media plugins. Simply visiting our website therefore does not establish a direct connection to the respective social networks through these links. Only when you click such a link do you leave our website, at which point the respective provider&apos;s privacy policy applies.</p>
+        <p>When you follow an advertising or affiliate link, the linked service receives your request, including your IP address and any partner identifier in the URL. The provider may use this identifier to attribute purchases and calculate commissions. We display these links to finance our content (Article 6(1)(f) GDPR).</p>
       </section>
       <section>
         <h2>Server-side social media counters and abuse prevention</h2>
         <p>Follower and subscriber counts relate to our own profiles. Our server retrieves them from YouTube, Instagram, Facebook and TikTok through their APIs. For Snapchat, the public profile page is read on the server. Your browser only calls our own API routes for this purpose. Your IP address and browser data are not forwarded to the platforms. Access tokens remain on the server. The legal basis for presenting our profile statistics is Article 6(1)(f) GDPR.</p>
         <p>We use Upstash Redis (Upstash, Inc., USA) for caching and abuse prevention. Social media counts are normally cached for ten minutes. During an outage, values up to 24 hours old may be displayed. If no value is available, the counter remains hidden.</p>
         <p>To limit abusive contact and administration requests, our server generates an identifier from your IP address, protected with a secret key and changing for each time window. Upstash receives this pseudonymised identifier and a request counter. The original visitor IP address, email address and message content are not transmitted as database entries. Identifiers are deleted after ten minutes. A global request counter without a visitor identifier is deleted after one hour. OAuth security states for administrators are deleted after no more than ten minutes.</p>
-        <p>The legal basis for abuse prevention is Article 6(1)(f) GDPR. Our legitimate interest is protecting the website and email delivery against abuse. Under Upstash&apos;s terms of service, its data processing terms form part of the contract and include standard contractual clauses for transfers to third countries. Processing outside the EEA cannot be ruled out. Further information is available in <a href="https://upstash.com/trust/privacy.pdf" target="_blank" rel="noopener noreferrer">Upstash&apos;s privacy notice</a> and <a href="https://upstash.com/trust/dpa.pdf" target="_blank" rel="noopener noreferrer">data processing terms</a>.</p>
+        <p>The legal basis for abuse prevention is Article 6(1)(f) GDPR. Our legitimate interest is protecting the website and email delivery against abuse. Upstash&apos;s published data processing terms include standard contractual clauses for transfers to third countries. Processing outside the EEA cannot be ruled out. Further information is available in <a href="https://upstash.com/trust/privacy.pdf" target="_blank" rel="noopener noreferrer">Upstash&apos;s privacy notice</a> and <a href="https://upstash.com/trust/dpa.pdf" target="_blank" rel="noopener noreferrer">data processing terms</a>.</p>
       </section>
       <section>
         <h2>Cookies, local content and visitor counts</h2>
@@ -114,7 +103,7 @@ export default function PrivacyPolicy() {
         <h2>11. Retention periods</h2>
         <p>Personal data is generally stored only for as long as required for the relevant processing purpose or by statutory retention obligations.</p>
         <p>Data from contact enquiries is deleted once the enquiry has been fully handled, provided no statutory retention obligations, legitimate interests in continued storage or other legal grounds prevent deletion.</p>
-        <p>If an enquiry leads to a contractual relationship or contains correspondence subject to commercial or tax law retention requirements, a longer statutory retention period may apply.</p>
+        <p>Where statutory retention duties apply, we retain the relevant records under Article 6(1)(c) GDPR. Under <a href="https://www.gesetze-im-internet.de/ao_1977/__147.html">section 147 AO</a> or <a href="https://www.gesetze-im-internet.de/hgb/__257.html">section 257 HGB</a>, relevant business correspondence is generally kept for six years and accounting vouchers for eight, starting at the end of the calendar year of receipt, dispatch or creation. These periods do not apply to every enquiry.</p>
       </section>
       <section>
         <h2>12. SSL or TLS encryption</h2>
@@ -158,7 +147,7 @@ export default function PrivacyPolicy() {
       <section>
         <h2>17. Updates and changes to this privacy policy</h2>
         <p>We update this privacy policy when our data processing activities, the services used or legal requirements change.</p>
-        <p>German source last updated on 9 October 2026. English translation dated 20 November 2026.</p>
+        <p>Last updated on 20 December 2026.</p>
       </section>
     </EnglishLegalPage>
   );

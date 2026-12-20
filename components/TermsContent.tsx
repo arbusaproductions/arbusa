@@ -25,12 +25,12 @@ export default function TermsContent({ privacyHref = "/datenschutz", imprintHref
           <p>Represented by Richard Petrauskas and Thomas Petrauskas.</p>
 
           <p>
-            Contact:{" "}
+            Business enquiries{" "}
             <a
-              href="mailto:arbusa.productions@gmail.com"
+              href="mailto:business@arbusaproductions.com"
               className="underline hover:text-emerald-400"
             >
-              arbusa.productions@gmail.com
+              business@arbusaproductions.com
             </a>
           </p>
         </section>
@@ -39,7 +39,7 @@ export default function TermsContent({ privacyHref = "/datenschutz", imprintHref
           <h2 className="text-xl font-semibold">2. Purpose of this website</h2>
 
           <p>
-            Arbusa Productions provides information about our content, projects
+            Arbusa Productions and Arbusa Garage provide information about our content, projects
             and social media channels.
           </p>
 
@@ -100,8 +100,9 @@ export default function TermsContent({ privacyHref = "/datenschutz", imprintHref
 
           <p>
             Once you leave our website, the terms and privacy policies of the
-            respective third-party provider apply. We are not responsible for
-            the content or availability of external websites.
+            respective third-party provider apply. Advertising and affiliate links
+            are labelled. We may earn a commission when you use a link or discount
+            code. The shop sets the offer terms and handles your purchase.
           </p>
         </section>
 
@@ -173,7 +174,7 @@ export default function TermsContent({ privacyHref = "/datenschutz", imprintHref
             website, the services used or legal requirements change.
           </p>
 
-          <p>Last updated: August 28, 2026</p>
+          <p>Last updated on 20 December 2026</p>
         </section>
       </div>
     </main>
