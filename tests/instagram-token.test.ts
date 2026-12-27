@@ -35,7 +35,8 @@ test("scheduled refresh persists the returned token, uses it next time and respe
     assert.equal(url.pathname, "/refresh_access_token");
     assert.equal(url.searchParams.get("grant_type"), "ig_refresh_token");
     assert.equal(url.searchParams.get("access_token"), calls === 1 ? "bootstrap-test-token" : "renewed-1");
-    assert.equal(options?.redirect, "error");
+    // The Workers runtime throws on redirect: "error"; Node does not.
+    assert.equal(options?.redirect, "manual");
     return Response.json({ access_token: `renewed-${calls}`, expires_in: 60 * DAY / 1000 });
   };
   assert.deepEqual(await refreshInstagramToken(env, { now: 2 * DAY, request }), { status: "refreshed" });
@@ -52,6 +53,7 @@ test("provider errors and malformed responses keep the token and retry next day 
   for (const request of [
     async () => { throw new Error("https://example.test/?access_token=secret"); },
     async () => Response.json({ error: { message: "secret" } }, { status: 400 }),
+    async () => new Response(null, { status: 302, headers: { Location: "https://example.test/" } }),
     async () => Response.json({ access_token: "bad", expires_in: "5184000" }),
     async () => Response.json({ access_token: "bad", expires_in: -1 }),
     async () => Response.json({ expires_in: 5184000 }),
